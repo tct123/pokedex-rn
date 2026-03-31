@@ -1,4 +1,4 @@
-import { fetchPokemon, fetchPokemons, extractIdFromUrl } from "../pokemon-api";
+import { extractIdFromUrl, fetchPokemon, fetchPokemons } from "../pokemon-api";
 import { PokemonApiResponse } from "../pokemon-api-response";
 
 const BASE_URL = "https://pokedex-mouzinho.leapcell.app";
@@ -226,14 +226,14 @@ describe("fetchPokemon", () => {
 
   it("throws when the network response is not ok", async () => {
     mockFetch.mockResolvedValueOnce(makeErrorResponse());
-    const warnSpy = jest.spyOn(console, "warn").mockImplementation(() => {});
+    const warnSpy = jest.spyOn(console, "warn").mockImplementation(() => { });
     await expect(fetchPokemon("1")).rejects.toThrow("Network response was not ok");
     warnSpy.mockRestore();
   });
 
   it("throws and warns on a network-level error", async () => {
     mockFetch.mockRejectedValueOnce(new Error("Failed to fetch"));
-    const warnSpy = jest.spyOn(console, "warn").mockImplementation(() => {});
+    const warnSpy = jest.spyOn(console, "warn").mockImplementation(() => { });
     await expect(fetchPokemon("1")).rejects.toThrow("Failed to fetch");
     expect(warnSpy).toHaveBeenCalledWith(
       "Error fetching Pokémon",

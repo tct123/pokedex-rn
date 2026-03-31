@@ -1,5 +1,5 @@
-import { Image } from "react-native";
 import { render } from "@testing-library/react-native";
+import { Image } from "react-native";
 import { EmptyState } from "../empty-state";
 
 describe("EmptyState", () => {

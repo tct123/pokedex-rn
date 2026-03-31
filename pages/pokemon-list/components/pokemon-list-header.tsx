@@ -1,10 +1,10 @@
 import { IconButton } from "@/components/ui/icon-button";
 import { DEFAULT_FILTERS } from "@/features/filter-pokemon-list";
+import { useCallback, useMemo } from "react";
+import type { LayoutChangeEvent } from "react-native";
 import { ImageBackground, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { usePokemonListContext } from "../context/pokemon-list-context";
-import { useCallback, useMemo } from "react";
-import type { LayoutChangeEvent } from "react-native";
 
 interface PokemonListHeaderProps {
   onFilterPress?: () => void;
@@ -44,7 +44,7 @@ export const PokemonListHeader = ({ onFilterPress, onSortPress, onGenerationPres
           top: -10,
         }}
       >
-        <View style={{flex: 1, marginTop: insets.top }}>
+        <View style={{ flex: 1, marginTop: insets.top }}>
           <TopBarActions
             onFilterPress={onFilterPress}
             onSortPress={onSortPress}
@@ -83,17 +83,17 @@ function TopBarActions({
       <IconButton
         icon={require("@/assets/images/generation.svg")}
         size={20}
-        onPress={onGenerationPress ?? (() => {})}
+        onPress={onGenerationPress ?? (() => { })}
         showIndicator={hasActiveGeneration}
       />
       <IconButton
         icon={require("@/assets/images/sort.svg")}
-        onPress={onSortPress ?? (() => {})}
+        onPress={onSortPress ?? (() => { })}
         showIndicator={hasActiveSort}
       />
       <IconButton
         icon={require("@/assets/images/filter.svg")}
-        onPress={onFilterPress ?? (() => {})}
+        onPress={onFilterPress ?? (() => { })}
         showIndicator={hasActiveFilters}
       />
     </View>

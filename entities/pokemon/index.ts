@@ -1,5 +1,5 @@
 export { fetchPokemons } from "./api/pokemon-api";
-export { Pokemon, PokemonPreview, EvolutionStage } from "./model/pokemon";
+export { EvolutionStage, Pokemon, PokemonPreview } from "./model/pokemon";
 export { PokemonStats } from "./model/pokemon-stats";
 export {
   BugType,
@@ -20,6 +20,6 @@ export {
   SteelType,
   WaterType
 } from "./model/pokemon-type";
-export { PokemonCard } from "./ui/pokemon-card";
 export { ALL_TYPES, getTypeDefenses } from "./model/type-effectiveness";
+export { PokemonCard } from "./ui/pokemon-card";
 

@@ -1,12 +1,12 @@
+import { LightColors } from "@/constants/theme";
 import React, { useEffect } from "react";
 import { Text } from "react-native";
 import Animated, {
-  useSharedValue,
   useAnimatedStyle,
+  useSharedValue,
   withTiming,
 } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { LightColors } from "@/constants/theme";
 
 interface ToastProps {
   message: string | null;

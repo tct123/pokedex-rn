@@ -18,26 +18,26 @@ interface StatCalculation {
  */
 export function calculateStatRange(baseStat: number, isHP: boolean = false): StatCalculation {
   const level = 100;
-  
+
   if (isHP) {
     // HP calculation
     // Min: IV=0, EV=0
     const minHP = Math.floor(0.01 * (2 * baseStat + 0 + Math.floor(0.25 * 0)) * level) + level + 10;
-    
+
     // Max: IV=31, EV=252
     const maxHP = Math.floor(0.01 * (2 * baseStat + 31 + Math.floor(0.25 * 252)) * level) + level + 10;
-    
+
     return { min: minHP, max: maxHP };
   } else {
     // Other stats calculation
     // Min: IV=0, EV=0, hindering nature (0.9x)
     const minBase = Math.floor(0.01 * (2 * baseStat + 0 + Math.floor(0.25 * 0)) * level + 5);
     const minStat = Math.floor(minBase * 0.9);
-    
+
     // Max: IV=31, EV=252, beneficial nature (1.1x)
     const maxBase = Math.floor(0.01 * (2 * baseStat + 31 + Math.floor(0.25 * 252)) * level + 5);
     const maxStat = Math.floor(maxBase * 1.1);
-    
+
     return { min: minStat, max: maxStat };
   }
 }

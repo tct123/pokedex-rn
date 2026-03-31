@@ -1,7 +1,7 @@
 import { Pokemon, getTypeDefenses } from "@/entities/pokemon";
 import { AppFonts } from "@/shared/ui/fonts";
-import { View, Text, ScrollView } from "react-native";
 import { Image } from "expo-image";
+import { ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 const STAT_LABELS: Record<string, string> = {

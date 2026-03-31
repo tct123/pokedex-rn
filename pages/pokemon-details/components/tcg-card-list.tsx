@@ -4,8 +4,8 @@ import { AppFonts } from "@/shared/ui/fonts";
 import React, { useCallback, useMemo, useState } from "react";
 import { ActivityIndicator, FlatList, Text, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
-import { TcgCardThumbnail } from "./tcg-card-thumbnail";
 import { TcgCardFullscreenViewer } from "./tcg-card-fullscreen-viewer";
+import { TcgCardThumbnail } from "./tcg-card-thumbnail";
 
 const CARD_WIDTH = 100;
 const CARD_HEIGHT = 140;

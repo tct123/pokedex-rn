@@ -1,6 +1,6 @@
-import { useState, useCallback, useRef } from "react";
-import { File, Paths } from "expo-file-system/next";
+import { File, Paths } from "expo-file-system";
 import * as MediaLibrary from "expo-media-library";
+import { useCallback, useRef, useState } from "react";
 import { Alert } from "react-native";
 
 export function useSaveImageToGallery(imageUrl: string, filename: string) {

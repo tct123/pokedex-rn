@@ -1,5 +1,5 @@
 export {
   computeHasActiveFilters,
   DEFAULT_FILTERS,
-  type PokemonFilters,
+  type PokemonFilters
 } from "./lib/use-filter-pokemon-list";

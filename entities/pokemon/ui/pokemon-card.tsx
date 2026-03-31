@@ -3,12 +3,12 @@ import { TextColors } from "@/constants/theme";
 import { Image as ExpoImage } from "expo-image";
 import React, { useState } from "react";
 import { Image, Pressable, Text, View } from "react-native";
-import { Pokemon } from "../model/pokemon";
 import Animated, {
   useAnimatedStyle,
   useSharedValue,
   withSpring,
 } from "react-native-reanimated";
+import { Pokemon } from "../model/pokemon";
 
 interface PokemonCardProps {
   pokemon: Pokemon;

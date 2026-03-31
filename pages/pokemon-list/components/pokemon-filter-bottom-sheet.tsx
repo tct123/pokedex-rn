@@ -1,5 +1,5 @@
+import { LightColors } from "@/constants/theme";
 import { ALL_TYPES, type PokemonType } from "@/entities/pokemon";
-import { LightColors, TextColors } from "@/constants/theme";
 import { DEFAULT_FILTERS, type PokemonFilters } from "@/features/filter-pokemon-list";
 import BottomSheet, {
   BottomSheetBackdrop,

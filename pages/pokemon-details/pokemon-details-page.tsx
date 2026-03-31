@@ -3,20 +3,20 @@ import PokemonInfo from "@/components/ui/pokemon-info";
 import { LightColors, TextColors } from "@/constants/theme";
 import useFetchPokemonById from "@/features/fetch-pokemon-by-id/use-fetch-pokemon-by-id";
 import { AppFonts } from "@/shared/ui/fonts";
+import { Image as ExpoImage } from "expo-image";
 import { useLocalSearchParams } from "expo-router";
 import { useCallback, useState } from "react";
-import { Image as ExpoImage } from "expo-image";
 import {
   ActivityIndicator,
   ImageBackground,
   useWindowDimensions,
   View,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { TabBar, TabBarItem, TabView } from "react-native-tab-view";
 import AboutPage from "./about-page";
-import StatsPage from "./stats-page";
 import EvolutionPage from "./evolution-page";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import StatsPage from "./stats-page";
 
 const routes = [
   { key: "about", title: "About" },

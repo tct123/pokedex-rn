@@ -145,11 +145,11 @@ async function generateIcons() {
   const monoSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" width="${SIZE}" height="${SIZE}" viewBox="0 0 ${SIZE} ${SIZE}">
   ${(() => {
-    const outerRadius = SIZE * 0.42;
-    const bandHeight = SIZE * 0.06;
-    const centerRadius = SIZE * 0.12;
-    const innerRadius = SIZE * 0.07;
-    return `
+      const outerRadius = SIZE * 0.42;
+      const bandHeight = SIZE * 0.06;
+      const centerRadius = SIZE * 0.12;
+      const innerRadius = SIZE * 0.07;
+      return `
     <circle cx="${HALF}" cy="${HALF}" r="${outerRadius}" fill="none" stroke="black" stroke-width="${SIZE * 0.025}"/>
     <path d="M ${HALF - outerRadius} ${HALF}
              A ${outerRadius} ${outerRadius} 0 0 1 ${HALF + outerRadius} ${HALF}
@@ -161,7 +161,7 @@ async function generateIcons() {
     <circle cx="${HALF}" cy="${HALF}" r="${centerRadius}" fill="black"/>
     <circle cx="${HALF}" cy="${HALF}" r="${innerRadius}" fill="white"/>
     `;
-  })()}
+    })()}
 </svg>`;
   await sharp(Buffer.from(monoSvg))
     .resize(1024, 1024)

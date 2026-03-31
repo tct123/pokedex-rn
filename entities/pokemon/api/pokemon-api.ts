@@ -1,7 +1,7 @@
 import { EvolutionStage, Pokemon } from "../model/pokemon";
-import { PokemonApiResponse, EvolutionChainApiResponse } from "./pokemon-api-response";
-import { mapResponseTypeToPokemonType } from "./pokemon-mapper";
 import { mapPokemonStats } from "../model/pokemon-stats";
+import { EvolutionChainApiResponse, PokemonApiResponse } from "./pokemon-api-response";
+import { mapResponseTypeToPokemonType } from "./pokemon-mapper";
 
 const BASE_URL = "https://pokedex-mouzinho.leapcell.app";
 
@@ -33,7 +33,7 @@ export async function fetchPokemon(id: string): Promise<Pokemon> {
       throw new Error("Network response was not ok");
     }
     const data: PokemonApiResponse = await response.json();
-    
+
     const evYieldMap = data.training.ev_yield.reduce(
       (acc, { stat, amount }) => {
         acc[stat.toLowerCase()] = amount;

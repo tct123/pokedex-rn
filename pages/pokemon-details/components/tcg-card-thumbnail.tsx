@@ -1,5 +1,5 @@
-import { TcgCard } from "@/entities/tcg-card";
 import { GreyColors } from "@/constants/theme";
+import { TcgCard } from "@/entities/tcg-card";
 import { Image } from "expo-image";
 import React, { useCallback, useEffect, useState } from "react";
 import { Pressable, View } from "react-native";
