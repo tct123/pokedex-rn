@@ -1,3 +1,4 @@
+import React from "react";
 import { ImageSourcePropType, Text, View } from "react-native";
 import { Badge } from "./badge";
 

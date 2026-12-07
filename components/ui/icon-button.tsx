@@ -1,5 +1,6 @@
 import { LightColors } from "@/constants/theme";
 import { Image } from "expo-image";
+import React from "react";
 import { ImageSourcePropType, Pressable, View } from "react-native";
 
 interface IconButtonProps {

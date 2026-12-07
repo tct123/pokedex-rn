@@ -1,7 +1,7 @@
 import { TextColors } from "@/constants/theme";
 import { Ionicons } from "@expo/vector-icons";
 import { Image } from "expo-image";
-import { useRef } from "react";
+import React, { useRef } from "react";
 import {
   Keyboard,
   Platform,
