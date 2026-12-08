@@ -2,10 +2,10 @@ import { useCallback, useEffect } from "react";
 import { LayoutChangeEvent, Text, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, {
-  runOnJS,
   useAnimatedStyle,
   useSharedValue,
 } from "react-native-reanimated";
+import { scheduleOnRN } from "react-native-worklets";
 import { LightColors, TextColors } from "../../../constants/theme";
 
 interface RangeSliderProps {
@@ -73,7 +73,7 @@ export function RangeSlider({
         Math.min(lowStart.value + e.translationX, highOffset.value - THUMB_SIZE),
       );
       lowOffset.value = newVal;
-      runOnJS(updateValues)(newVal, highOffset.value, sliderWidth.value);
+      scheduleOnRN(updateValues)(newVal, highOffset.value, sliderWidth.value);
     });
 
   const highGesture = Gesture.Pan()
@@ -86,7 +86,7 @@ export function RangeSlider({
         Math.min(highStart.value + e.translationX, sliderWidth.value),
       );
       highOffset.value = newVal;
-      runOnJS(updateValues)(lowOffset.value, newVal, sliderWidth.value);
+      scheduleOnRN(updateValues)(lowOffset.value, newVal, sliderWidth.value);
     });
 
   const lowThumbStyle = useAnimatedStyle(() => ({
