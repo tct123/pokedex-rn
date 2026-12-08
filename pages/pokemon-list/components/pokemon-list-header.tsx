@@ -1,9 +1,10 @@
-import { IconButton } from "@/components/ui/icon-button";
-import { DEFAULT_FILTERS } from "@/features/filter-pokemon-list";
+import { ImageBackground } from "expo-image";
 import { useCallback, useMemo } from "react";
 import type { LayoutChangeEvent } from "react-native";
-import { ImageBackground, Text, View } from "react-native";
+import { Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { IconButton } from "../../../components/ui/icon-button";
+import { DEFAULT_FILTERS } from "../../../features/filter-pokemon-list";
 import { usePokemonListContext } from "../context/pokemon-list-context";
 
 interface PokemonListHeaderProps {

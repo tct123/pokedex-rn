@@ -1,5 +1,4 @@
-import { LightColors, TextColors } from "@/constants/theme";
-import React, { useCallback, useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import { LayoutChangeEvent, Text, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, {
@@ -7,6 +6,7 @@ import Animated, {
   useAnimatedStyle,
   useSharedValue,
 } from "react-native-reanimated";
+import { LightColors, TextColors } from "../../../constants/theme";
 
 interface RangeSliderProps {
   min: number;

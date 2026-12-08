@@ -1,6 +1,6 @@
-import { Pokemon } from "@/entities/pokemon";
-import { computeHasActiveFilters } from "@/features/filter-pokemon-list";
 import { useMemo } from "react";
+import { Pokemon } from "../../../entities/pokemon";
+import { computeHasActiveFilters } from "../../../features/filter-pokemon-list";
 import { usePokemonListContext } from "../context/pokemon-list-context";
 
 export type ListItem =

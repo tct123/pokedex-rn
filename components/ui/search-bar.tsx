@@ -1,7 +1,6 @@
-import { TextColors } from "@/constants/theme";
 import { Ionicons } from "@expo/vector-icons";
 import { Image } from "expo-image";
-import React, { useRef } from "react";
+import { useRef } from "react";
 import {
   Keyboard,
   Platform,
@@ -10,6 +9,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { TextColors } from "../../constants/theme";
 
 interface SearchBarProps {
   value?: string;

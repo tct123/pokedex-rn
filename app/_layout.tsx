@@ -1,13 +1,13 @@
-import { persister, QUERY_CACHE_BUSTER, queryClient } from "@/shared/lib/query-client";
 import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client";
 import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import { StatusBar } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import "../global.css";
+import { persister, QUERY_CACHE_BUSTER, queryClient } from "../shared/lib/query-client";
 
 // Keep the splash screen visible while we fetch resources
 SplashScreen.preventAutoHideAsync();

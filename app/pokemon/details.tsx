@@ -1,1 +1,1 @@
-export { default } from '@/pages/pokemon-details';
+export { default } from '../../pages/pokemon-details';

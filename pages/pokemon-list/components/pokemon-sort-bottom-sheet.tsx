@@ -1,4 +1,3 @@
-import { LightColors } from "@/constants/theme";
 import BottomSheet, {
   BottomSheetBackdrop,
   BottomSheetView,
@@ -6,6 +5,7 @@ import BottomSheet, {
 import React, { forwardRef, useCallback } from "react";
 import { Text, TouchableOpacity, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { LightColors } from "../../../constants/theme";
 
 export type SortOption = "smallest-first" | "largest-first" | "a-z" | "z-a";
 

@@ -1,9 +1,9 @@
-import { TcgCard } from "@/entities/tcg-card";
-import { useLoadTcgCards } from "@/features/load-tcg-cards";
-import { AppFonts } from "@/shared/ui/fonts";
 import React, { useCallback, useMemo, useState } from "react";
 import { ActivityIndicator, FlatList, Text, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
+import { TcgCard } from "../../../entities/tcg-card";
+import { useLoadTcgCards } from "../../../features/load-tcg-cards";
+import { AppFonts } from "../../../shared/ui/fonts";
 import { TcgCardFullscreenViewer } from "./tcg-card-fullscreen-viewer";
 import { TcgCardThumbnail } from "./tcg-card-thumbnail";
 

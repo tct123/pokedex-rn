@@ -1,5 +1,3 @@
-import { GreyColors } from "@/constants/theme";
-import { TcgCard } from "@/entities/tcg-card";
 import { Image } from "expo-image";
 import React, { useCallback, useEffect, useState } from "react";
 import { Pressable, View } from "react-native";
@@ -10,6 +8,8 @@ import Animated, {
   withRepeat,
   withTiming,
 } from "react-native-reanimated";
+import { GreyColors } from "../../../constants/theme";
+import { TcgCard } from "../../../entities/tcg-card";
 
 const CARD_WIDTH = 100;
 const CARD_HEIGHT = 140;

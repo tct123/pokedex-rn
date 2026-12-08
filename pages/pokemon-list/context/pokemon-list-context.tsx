@@ -1,8 +1,8 @@
-import { type PokemonListParams } from "@/entities/pokemon/api/pokemon-api";
-import { computeHasActiveFilters, DEFAULT_FILTERS, type PokemonFilters } from "@/features/filter-pokemon-list";
-import { useLoadPokemons, type LoadPokemonsResult } from "@/features/load-pokemons";
 import { createContext, useCallback, useContext, useMemo, useRef, useState } from "react";
 import { useSharedValue, type SharedValue } from "react-native-reanimated";
+import { PokemonListParams } from "../../../entities/pokemon/api/pokemon-api";
+import { DEFAULT_FILTERS, PokemonFilters, computeHasActiveFilters } from "../../../features/filter-pokemon-list";
+import { LoadPokemonsResult, useLoadPokemons } from "../../../features/load-pokemons";
 import { type Generation } from "../components/pokemon-generation-bottom-sheet";
 import { type SortOption } from "../components/pokemon-sort-bottom-sheet";
 

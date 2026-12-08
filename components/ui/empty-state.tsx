@@ -1,4 +1,3 @@
-import { TextColors } from "@/constants/theme";
 import React from "react";
 import {
   Image,
@@ -6,6 +5,7 @@ import {
   Text,
   View,
 } from "react-native";
+import { TextColors } from "../../constants/theme";
 
 interface EmptyStateProps {
   title: string;

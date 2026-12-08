@@ -1,6 +1,3 @@
-import { Pokemon } from "@/entities/pokemon";
-import { EvolutionStage } from "@/entities/pokemon/model/pokemon";
-import { AppFonts } from "@/shared/ui/fonts";
 import { Image as ExpoImage } from "expo-image";
 import { useRouter } from "expo-router";
 import { Pressable, ScrollView, Text, View } from "react-native";
@@ -9,6 +6,9 @@ import Animated, {
   useSharedValue,
   withSpring,
 } from "react-native-reanimated";
+import { Pokemon } from "../../entities/pokemon";
+import { EvolutionStage } from "../../entities/pokemon/model/pokemon";
+import { AppFonts } from "../../shared/ui/fonts";
 
 function PokemonStageView({ stage }: { stage: EvolutionStage }) {
   const router = useRouter();

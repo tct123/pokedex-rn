@@ -1,8 +1,8 @@
-import { Pokemon } from "@/entities/pokemon";
-import { AppFonts } from "@/shared/ui/fonts";
 import { Image } from "expo-image";
 import { ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Pokemon } from "../../entities/pokemon";
+import { AppFonts } from "../../shared/ui/fonts";
 import { TcgCardList } from "./components/tcg-card-list";
 
 function InfoRow({ label, children }: { label: string; children: React.ReactNode }) {

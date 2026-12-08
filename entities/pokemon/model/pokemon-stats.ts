@@ -1,4 +1,4 @@
-import captalize from "@/shared/lib/captalize";
+import captalize from "../../../shared/lib/captalize";
 
 export interface PokemonStatResponse {
   name: string;

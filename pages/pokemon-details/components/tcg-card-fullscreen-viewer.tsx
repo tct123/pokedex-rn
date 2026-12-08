@@ -1,4 +1,3 @@
-import { TcgCard } from "@/entities/tcg-card";
 import { Ionicons } from "@expo/vector-icons";
 import BottomSheet from "@gorhom/bottom-sheet";
 import { Image } from "expo-image";
@@ -22,6 +21,7 @@ import Animated, {
 } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { scheduleOnRN } from "react-native-worklets";
+import { TcgCard } from "../../../entities/tcg-card";
 import { TcgCardActionsBottomSheet } from "./tcg-card-actions-bottom-sheet";
 
 const CARD_SCALE_RATIO = 0.85;

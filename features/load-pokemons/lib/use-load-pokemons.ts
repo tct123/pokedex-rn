@@ -1,8 +1,8 @@
-import { Pokemon } from "@/entities/pokemon";
-import { fetchPokemons, PokemonListParams } from "@/entities/pokemon/api/pokemon-api";
-import { pokemonKeys } from "@/shared/lib/query-keys";
 import { useInfiniteQuery, useQueryClient } from "@tanstack/react-query";
 import { useMemo } from "react";
+import { Pokemon } from "../../../entities/pokemon";
+import { fetchPokemons, PokemonListParams } from "../../../entities/pokemon/api/pokemon-api";
+import { pokemonKeys } from "../../../shared/lib/query-keys";
 
 interface LoadPokemonsState {
   loading: boolean;

@@ -1,13 +1,13 @@
-import { EmptyState } from "@/components/ui/empty-state";
-import { SearchBar } from "@/components/ui/search-bar";
-import { LightColors, TextColors } from "@/constants/theme";
-import type { Pokemon } from "@/entities/pokemon";
-import { PokemonCard } from "@/entities/pokemon";
 import { router } from "expo-router";
 import { memo, useCallback } from "react";
 import { ActivityIndicator, Image, Text, TouchableOpacity, View } from "react-native";
 import Animated, { useAnimatedStyle, withTiming } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { EmptyState } from "../../../components/ui/empty-state";
+import { SearchBar } from "../../../components/ui/search-bar";
+import { LightColors, TextColors } from "../../../constants/theme";
+import type { Pokemon } from "../../../entities/pokemon";
+import { PokemonCard } from "../../../entities/pokemon";
 import { usePokemonListContext } from "../context/pokemon-list-context";
 import type { ListItem } from "../hooks/use-pokemon-list-data";
 import { ClearFiltersPill } from "./clear-filters-pill";

@@ -1,4 +1,3 @@
-import { LightColors } from "@/constants/theme";
 import BottomSheet, {
   BottomSheetBackdrop,
   BottomSheetScrollView,
@@ -7,6 +6,7 @@ import { Image } from "expo-image";
 import React, { forwardRef, useCallback } from "react";
 import { Text, TouchableOpacity, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { LightColors } from "../../../constants/theme";
 
 export type Generation = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | null;
 

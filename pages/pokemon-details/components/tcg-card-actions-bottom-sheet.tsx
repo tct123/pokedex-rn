@@ -1,5 +1,3 @@
-import { GreyColors, TextColors } from "@/constants/theme";
-import { useSaveImageToGallery } from "@/shared/hooks/use-save-image-to-gallery";
 import { Ionicons } from "@expo/vector-icons";
 import BottomSheet, {
   BottomSheetBackdrop,
@@ -8,6 +6,8 @@ import BottomSheet, {
 import React, { forwardRef, useCallback } from "react";
 import { ActivityIndicator, Text, TouchableOpacity } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { GreyColors, TextColors } from "../../../constants/theme";
+import { useSaveImageToGallery } from "../../../shared/hooks/use-save-image-to-gallery";
 
 interface TcgCardActionsBottomSheetProps {
   imageUrl: string;

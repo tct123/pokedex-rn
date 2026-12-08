@@ -1,7 +1,7 @@
-import { Pokemon } from "@/entities/pokemon";
-import { fetchPokemon } from "@/entities/pokemon/api/pokemon-api";
-import { pokemonKeys } from "@/shared/lib/query-keys";
 import { useQuery } from "@tanstack/react-query";
+import { Pokemon } from "../../entities/pokemon";
+import { fetchPokemon } from "../../entities/pokemon/api/pokemon-api";
+import { pokemonKeys } from "../../shared/lib/query-keys";
 
 export interface FetchPokemonState {
   pokemon: Pokemon | null;

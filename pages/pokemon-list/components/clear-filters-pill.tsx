@@ -1,7 +1,7 @@
-import { LightColors } from "@/constants/theme";
 import { Ionicons } from "@expo/vector-icons";
 import { memo } from "react";
 import { Text, TouchableOpacity, View } from "react-native";
+import { LightColors } from "../../../constants/theme";
 import { usePokemonListContext } from "../context/pokemon-list-context";
 
 export const ClearFiltersPill = memo(function ClearFiltersPill() {

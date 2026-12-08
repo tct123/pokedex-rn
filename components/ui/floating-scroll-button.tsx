@@ -1,8 +1,7 @@
-import { LightColors } from "@/constants/theme";
 import { Ionicons } from "@expo/vector-icons";
-import React from "react";
 import { Pressable } from "react-native";
 import Animated, { useAnimatedStyle, withSpring } from "react-native-reanimated";
+import { LightColors } from "../../constants/theme";
 
 interface FloatingScrollButtonProps {
   visible: boolean;

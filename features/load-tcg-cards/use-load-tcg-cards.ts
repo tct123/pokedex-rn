@@ -1,7 +1,7 @@
-import { fetchTcgCards } from "@/entities/tcg-card";
-import { tcgCardKeys } from "@/shared/lib/query-keys";
 import { useInfiniteQuery } from "@tanstack/react-query";
 import { useMemo } from "react";
+import { fetchTcgCards } from "../../entities/tcg-card";
+import { tcgCardKeys } from "../../shared/lib/query-keys";
 
 interface UseLoadTcgCardsOptions {
   pokemonName: string;

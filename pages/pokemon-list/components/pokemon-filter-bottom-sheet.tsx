@@ -1,6 +1,3 @@
-import { LightColors } from "@/constants/theme";
-import { ALL_TYPES, type PokemonType } from "@/entities/pokemon";
-import { DEFAULT_FILTERS, type PokemonFilters } from "@/features/filter-pokemon-list";
 import BottomSheet, {
   BottomSheetBackdrop,
   BottomSheetScrollView,
@@ -15,6 +12,9 @@ import {
 } from "react-native";
 import { ScrollView } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { LightColors } from "../../../constants/theme";
+import { ALL_TYPES, type PokemonType } from "../../../entities/pokemon";
+import { DEFAULT_FILTERS, type PokemonFilters } from "../../../features/filter-pokemon-list";
 import { RangeSlider } from "./range-slider";
 
 const SORTED_TYPES = [...ALL_TYPES].sort((a, b) => a.name.localeCompare(b.name));

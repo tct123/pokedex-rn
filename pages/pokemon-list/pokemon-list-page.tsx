@@ -1,10 +1,10 @@
-import { FloatingScrollButton } from "@/components/ui/floating-scroll-button";
-import { Toast } from "@/components/ui/toast";
-import { LightColors } from "@/constants/theme";
 import type BottomSheet from "@gorhom/bottom-sheet";
 import { FlashList } from "@shopify/flash-list";
 import { useCallback, useRef } from "react";
 import { ActivityIndicator, View } from "react-native";
+import { FloatingScrollButton } from "../../components/ui/floating-scroll-button";
+import { Toast } from "../../components/ui/toast";
+import { LightColors } from "../../constants/theme";
 import { PokemonFilterBottomSheet } from "./components/pokemon-filter-bottom-sheet";
 import { PokemonGenerationBottomSheet } from "./components/pokemon-generation-bottom-sheet";
 import { PokemonListHeader } from "./components/pokemon-list-header";

@@ -1,8 +1,7 @@
-import { PokemonListProvider } from "@/pages/pokemon-list";
 import { Stack } from "expo-router";
-import React from "react";
 import { StatusBar } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { PokemonListProvider } from "../../pages/pokemon-list";
 
 export default function PokemonListLayout() {
   return (

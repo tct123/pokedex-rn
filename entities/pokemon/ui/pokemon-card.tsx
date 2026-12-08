@@ -1,5 +1,3 @@
-import { Badge } from "@/components/ui/badge";
-import { TextColors } from "@/constants/theme";
 import { Image as ExpoImage } from "expo-image";
 import React, { useState } from "react";
 import { Image, Pressable, Text, View } from "react-native";
@@ -8,6 +6,8 @@ import Animated, {
   useSharedValue,
   withSpring,
 } from "react-native-reanimated";
+import { Badge } from "../../../components/ui/badge";
+import { TextColors } from "../../../constants/theme";
 import { Pokemon } from "../model/pokemon";
 
 interface PokemonCardProps {
