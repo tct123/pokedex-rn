@@ -99,17 +99,17 @@ export const PokemonGenerationBottomSheet = forwardRef<
 >(function PokemonGenerationBottomSheet({ generation, onSelect }, ref) {
   const insets = useSafeAreaInsets();
 
-  const renderBackdrop = useCallback(
-    (props: any) => (
-      <BottomSheetBackdrop
-        {...props}
-        disappearsOnIndex={-1}
-        appearsOnIndex={0}
-        opacity={0.5}
-      />
-    ),
-    [],
-  );
+  // const renderBackdrop = useCallback(
+  //   (props: any) => (
+  //     <BottomSheetBackdrop
+  //       {...props}
+  //       disappearsOnIndex={-1}
+  //       appearsOnIndex={0}
+  //       opacity={0.5}
+  //     />
+  //   ),
+  //   [],
+  // );
 
   const handleSelect = useCallback(
     (gen: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8) => {
@@ -126,7 +126,7 @@ export const PokemonGenerationBottomSheet = forwardRef<
       index={-1}
       snapPoints={["45%"]}
       enablePanDownToClose
-      backdropComponent={renderBackdrop}
+      // backdropComponent={renderBackdrop}
       handleIndicatorStyle={{ backgroundColor: "#C4C4C4", width: 40 }}
       backgroundStyle={{
         borderTopLeftRadius: 30,

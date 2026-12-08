@@ -1,4 +1,4 @@
-import BottomSheet from '@expo/ui/community/bottom-sheet';
+import BottomSheet, { BottomSheetScrollView } from '@expo/ui/community/bottom-sheet';
 import { Image } from "expo-image";
 import React, { forwardRef, useCallback, useEffect, useMemo, useState } from "react";
 import {
@@ -107,17 +107,17 @@ export const PokemonFilterBottomSheet = forwardRef<
     [filters],
   );
 
-  const renderBackdrop = useCallback(
-    (props: any) => (
-      <BottomSheetBackdrop
-        {...props}
-        disappearsOnIndex={-1}
-        appearsOnIndex={0}
-        opacity={0.5}
-      />
-    ),
-    [],
-  );
+  // const renderBackdrop = useCallback(
+  //   (props: any) => (
+  //     <BottomSheetBackdrop
+  //       {...props}
+  //       disappearsOnIndex={-1}
+  //       appearsOnIndex={0}
+  //       opacity={0.5}
+  //     />
+  //   ),
+  //   [],
+  // );
 
   const toggleType = useCallback((typeName: string) => {
     setLocalFilters((prev) => ({
@@ -177,7 +177,7 @@ export const PokemonFilterBottomSheet = forwardRef<
       index={-1}
       snapPoints={snapPoints}
       enablePanDownToClose
-      backdropComponent={renderBackdrop}
+      // backdropComponent={renderBackdrop}
       onChange={handleSheetChanges}
       handleIndicatorStyle={{ backgroundColor: "#C4C4C4", width: 40 }}
       backgroundStyle={{ borderTopLeftRadius: 30, borderTopRightRadius: 30, backgroundColor: "white" }}
