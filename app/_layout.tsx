@@ -54,10 +54,10 @@ export default function RootLayout() {
             }}
           >
             <Stack.Screen name="(pokemon-list)" options={{ headerShown: false }} />
-            <Stack.Screen name="(pokemon)" />
           </Stack>
         </SafeAreaProvider>
       </GestureHandlerRootView>
     </PersistQueryClientProvider>
   );
 }
+// <Stack.Screen name="(pokemon)" />
