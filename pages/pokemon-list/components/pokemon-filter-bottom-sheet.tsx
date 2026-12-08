@@ -1,7 +1,4 @@
-import BottomSheet, {
-  BottomSheetBackdrop,
-  BottomSheetScrollView,
-} from "@gorhom/bottom-sheet";
+import BottomSheet from '@expo/ui/community/bottom-sheet';
 import { Image } from "expo-image";
 import React, { forwardRef, useCallback, useEffect, useMemo, useState } from "react";
 import {

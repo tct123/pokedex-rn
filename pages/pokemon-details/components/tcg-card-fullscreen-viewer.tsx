@@ -1,5 +1,5 @@
+import BottomSheet from '@expo/ui/community/bottom-sheet';
 import { Ionicons } from "@expo/vector-icons";
-import BottomSheet from "@gorhom/bottom-sheet";
 import { Image } from "expo-image";
 import React, { useCallback, useMemo, useRef } from "react";
 import {

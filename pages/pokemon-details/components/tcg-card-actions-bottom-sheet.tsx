@@ -1,8 +1,5 @@
+import BottomSheet, { BottomSheetView } from '@expo/ui/community/bottom-sheet';
 import { Ionicons } from "@expo/vector-icons";
-import BottomSheet, {
-  BottomSheetBackdrop,
-  BottomSheetView,
-} from "@gorhom/bottom-sheet";
 import React, { forwardRef, useCallback } from "react";
 import { ActivityIndicator, Text, TouchableOpacity } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";

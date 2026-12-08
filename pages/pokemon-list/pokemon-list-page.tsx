@@ -1,4 +1,4 @@
-import type BottomSheet from "@gorhom/bottom-sheet";
+import type BottomSheet from '@expo/ui/community/bottom-sheet';
 import { FlashList } from "@shopify/flash-list";
 import { useCallback, useRef } from "react";
 import { ActivityIndicator, View } from "react-native";
