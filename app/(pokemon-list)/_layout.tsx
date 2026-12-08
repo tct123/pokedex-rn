@@ -6,7 +6,7 @@ import { PokemonListProvider } from "../../pages/pokemon-list";
 export default function PokemonListLayout() {
   return (
     <SafeAreaView className="flex-1" edges={["bottom"]}>
-      <StatusBar barStyle="dark-content" translucent backgroundColor="transparent" />
+      <StatusBar barStyle="dark-content" />
       <PokemonListProvider>
         <Stack>
           <Stack.Screen

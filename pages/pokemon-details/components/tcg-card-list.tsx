@@ -97,7 +97,7 @@ export const TcgCardList = React.memo(function TcgCardList({
         <GestureDetector gesture={listGesture}>
           <FlatList
             className="mt-3"
-            data={visibleCards}
+            data={visibleCards ?? []}
             renderItem={renderItem}
             keyExtractor={(item) => item.id}
             horizontal
