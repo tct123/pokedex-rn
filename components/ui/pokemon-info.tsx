@@ -1,4 +1,5 @@
-import { ImageSourcePropType, Text, View } from "react-native";
+import { ImageSource } from "expo-image";
+import { Text, View } from "react-native";
 import { Badge } from "./badge";
 
 export interface PokemonInfoProps {
@@ -6,7 +7,7 @@ export interface PokemonInfoProps {
   name: string;
   types: {
     name: string;
-    icon: ImageSourcePropType;
+    icon: ImageSource;
     foregroundColor: string;
   }[];
   className?: string;
