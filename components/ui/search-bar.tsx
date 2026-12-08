@@ -6,6 +6,7 @@ import {
   Platform,
   Pressable,
   TextInput,
+  TextInputInstance,
   TouchableOpacity,
   View,
 } from "react-native";
@@ -24,7 +25,7 @@ export function SearchBar({
   placeholder = "Search Pokémon",
   className,
 }: SearchBarProps) {
-  const textInputRef = useRef<TextInput>(null);
+  const textInputRef = useRef<TextInputInstance>(null);
   const handleClear = () => {
     Keyboard.dismiss();
     onSearch("");

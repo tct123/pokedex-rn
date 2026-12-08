@@ -1,12 +1,11 @@
-import { Image } from "expo-image";
+import { Image, type ImageSource } from "expo-image";
 import {
-  ImageSourcePropType,
   Text,
   View,
 } from "react-native";
 
 interface BadgeProps {
-  image: ImageSourcePropType;
+  image: ImageSource;
   label?: string;
   backgroundColor: string;
   className?: string;

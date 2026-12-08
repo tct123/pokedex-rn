@@ -73,7 +73,7 @@ export function RangeSlider({
         Math.min(lowStart.value + e.translationX, highOffset.value - THUMB_SIZE),
       );
       lowOffset.value = newVal;
-      scheduleOnRN(updateValues)(newVal, highOffset.value, sliderWidth.value);
+      scheduleOnRN(updateValues, newVal, highOffset.value, sliderWidth.value);
     });
 
   const highGesture = Gesture.Pan()
@@ -86,7 +86,7 @@ export function RangeSlider({
         Math.min(highStart.value + e.translationX, sliderWidth.value),
       );
       highOffset.value = newVal;
-      scheduleOnRN(updateValues)(lowOffset.value, newVal, sliderWidth.value);
+      scheduleOnRN(updateValues, lowOffset.value, newVal, sliderWidth.value);
     });
 
   const lowThumbStyle = useAnimatedStyle(() => ({

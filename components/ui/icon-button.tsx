@@ -1,9 +1,9 @@
-import { Image } from "expo-image";
-import { ImageSourcePropType, Pressable, View } from "react-native";
+import { Image, ImageSource } from "expo-image";
+import { Pressable, View } from "react-native";
 import { LightColors } from "../../constants/theme";
 
 interface IconButtonProps {
-  icon: ImageSourcePropType;
+  icon: ImageSource;
   onPress: () => void;
   size?: number;
   showIndicator?: boolean;

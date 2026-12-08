@@ -110,7 +110,7 @@ export const TcgCardList = React.memo(function TcgCardList({
                 <View style={footerStyle}>
                   <ActivityIndicator color={typeColor} />
                 </View>
-              ) : null
+              ) : undefined
             }
           />
         </GestureDetector>
